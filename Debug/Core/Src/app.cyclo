@@ -1,0 +1,2 @@
+../Core/Src/app.cpp:8:6:void App_Init()	1
+../Core/Src/app.cpp:13:6:void App_Run()	4
