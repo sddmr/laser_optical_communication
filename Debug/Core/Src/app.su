@@ -1,2 +1,2 @@
-../Core/Src/app.cpp:8:6:void App_Init()	4	static
-../Core/Src/app.cpp:13:6:void App_Run()	24	static
+../Core/Src/app.cpp:31:6:void App_Init()	8	static
+../Core/Src/app.cpp:41:6:void App_Run()	16	static
