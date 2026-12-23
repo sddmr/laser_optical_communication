@@ -1,2 +1,9 @@
-../Core/Src/app.cpp:31:6:void App_Init()	8	static
-../Core/Src/app.cpp:41:6:void App_Run()	16	static
+../Core/Src/app.cpp:30:16:uint8_t crc8(const char*)	24	static
+../Core/Src/app.cpp:40:13:void uart_text(const char*)	16	static
+../Core/Src/app.cpp:45:13:void laser_write(GPIO_PinState, uint8_t)	16	static
+../Core/Src/app.cpp:51:16:uint8_t queue_frame(const char*)	24	static
+../Core/Src/app.cpp:69:12:int from_hex(char)	16	static
+../Core/Src/app.cpp:71:13:void handle_frame(char*)	80	static
+../Core/Src/app.cpp:97:6:void App_UART_ReceiveByte(uint8_t)	16	static
+../Core/Src/app.cpp:105:6:void App_Init()	8	static
+../Core/Src/app.cpp:112:6:void App_Run()	240	static,ignoring_inline_asm
